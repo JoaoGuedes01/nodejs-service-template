@@ -1,0 +1,83 @@
+{
+  "name": "nodejs-service-template",
+  "version": "1.0.0",
+  "description": "Template for a complete and well structured Node.js service",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "docs": "swagger-jsdoc -d swagger.config.js -o docs/swagger.json src/routes/*.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "winston": "^3.11.0",
+    "winston-daily-rotate-file": "^4.7.1",
+    "swagger-ui-express": "^5.0.0",
+    "swagger-jsdoc": "^6.2.8",
+    "sequelize": "^6.35.0",
+    "redis": "^4.6.10",
+    "dotenv": "^16.3.1",
+    "joi": "^17.11.0",
+    "axios": "^1.6.1",
+    "p-retry": "^6.2.0",
+    "p-limit": "^4.0.0",
+    "helmet": "^7.1.0",
+    "cors": "^2.8.5",
+    "compression": "^1.7.4",
+    "express-rate-limit": "^7.1.5",
+    "http-status": "^1.7.3",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.7.0",
+    "eslint": "^8.54.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.29.0",
+    "supertest": "^6.3.3",
+    "@types/jest": "^29.5.8"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoaoGuedes01/nodejs-service-template.git"
+  },
+  "keywords": [
+    "microservice",
+    "nodejs",
+    "template",
+    "express",
+    "jest",
+    "eslint",
+    "HTTP",
+    "REST",
+    "API",
+    "service",
+    "boilerplate",
+    "starter",
+    "backend",
+    "openAPI",
+    "OSS",
+    "winston",
+    "swagger",
+    "sequelize",
+    "redis",
+    "rate-limiting",
+    "functional",
+    "async-await"
+  ],
+  "author": "João Guedes",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JoaoGuedes01/nodejs-service-template/issues"
+  },
+  "homepage": "https://github.com/JoaoGuedes01/nodejs-service-template#readme"
+}
